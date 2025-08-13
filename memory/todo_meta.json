@@ -1,0 +1,90 @@
+{
+  "todos": {
+    "Coordinator": {
+      "1": {
+        "id": "1",
+        "content": "Update Professional Experience Section",
+        "details": "Add new tab mentioning 3 years of freelance work as Video Editor & Creative Designer, handling projects independently",
+        "status": "pending",
+        "priority": "high"
+      },
+      "2": {
+        "id": "2",
+        "content": "Update Education & Training Section",
+        "details": "Update with FYBA Psychology from SONOPANT DANDEKAR ARTS COLLEGE, PALGHAR (Present), Adobe Premiere Pro Certified Expert (2023), Advanced Color Grading Workshop from Filmora Academy (2024)",
+        "status": "pending",
+        "priority": "high"
+      },
+      "3": {
+        "id": "3",
+        "content": "Update Awards & Recognition Section",
+        "details": "Add Creative Video Editing Excellence Award from Mediaguys (2023), Cofly X Mediaguys Collaboration Recognition (2024), 100+ Successful Video Projects Achievement (2024)",
+        "status": "pending",
+        "priority": "high"
+      },
+      "4": {
+        "id": "4",
+        "content": "Add Client Testimonials Details",
+        "details": "Add client information for Ananya Mehta (UrbanHues Interiors, India), Daniel Roberts (BrightFrame Studios, UK), Arjun Sharma (PixelWave Media, India)",
+        "status": "pending",
+        "priority": "medium"
+      },
+      "5": {
+        "id": "5",
+        "content": "Implement Brand Logo Slider",
+        "details": "Create continuously sliding logo carousel under 'Collaborated with industry leaders' tab in Trusted by Creative Professionals section",
+        "status": "pending",
+        "priority": "medium"
+      },
+      "6": {
+        "id": "6",
+        "content": "Add LinkedIn Profile Integration",
+        "details": "Add LinkedIn profile link https://www.linkedin.com/in/bhaveshgoyal-ds/ to LinkedIn Recommendations section and Connect on LinkedIn section",
+        "status": "pending",
+        "priority": "medium"
+      },
+      "7": {
+        "id": "7",
+        "content": "Implement Testimonial Submission System",
+        "details": "Set up Submit Testimonial button with options for video upload or text input, sending submissions to creativebhavesh.ds@gmail.com",
+        "status": "pending",
+        "priority": "high"
+      },
+      "8": {
+        "id": "8",
+        "content": "Add Contact Information",
+        "details": "Add phone number +91 99751 99610 to Schedule a Call section",
+        "status": "pending",
+        "priority": "medium"
+      },
+      "9": {
+        "id": "9",
+        "content": "Update Project Inquiry Form",
+        "details": "Make mobile number field mandatory and ensure all form submissions send to creativebhavesh.ds@gmail.com",
+        "status": "pending",
+        "priority": "high"
+      },
+      "10": {
+        "id": "10",
+        "content": "Enhance FAQ Section",
+        "details": "Increase number of questions/answers, make them more detailed and personalized with Bhavesh's name, add smooth dropdown animations",
+        "status": "pending",
+        "priority": "medium"
+      },
+      "11": {
+        "id": "11",
+        "content": "Update Footer Social Media Links",
+        "details": "Add LinkedIn (https://www.linkedin.com/in/bhaveshgoyal-ds/) and Instagram (https://www.instagram.com/bhaveshgoyal.ds/) links, replace YouTube icon with Fiverr icon (no link)",
+        "status": "pending",
+        "priority": "low"
+      },
+      "12": {
+        "id": "12",
+        "content": "Final Testing and Deployment",
+        "details": "Comprehensive testing of all website functionality, email integrations, animations, and responsive design. Deploy updated website and provide final link",
+        "status": "pending",
+        "priority": "high"
+      }
+    }
+  }
+}
